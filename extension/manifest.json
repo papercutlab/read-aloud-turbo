@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Read Aloud Turbo for Claude (unofficial)",
+  "version": "0.1.0",
+  "description": "Plays read-aloud on claude.ai at up to 3x speed. Same voice, same pitch, processed locally in your browser.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["turbo.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}
